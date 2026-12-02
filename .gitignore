@@ -1,0 +1,17 @@
+node_modules/
+console-config.json
+console-tokens.json
+foundry-api-key.txt
+foundry-gm-password.txt
+journal-*.json
+table-*.json
+whispers-*.json
+notes-*.json
+digest-*.json
+requests-*.json
+presence-*.json
+pause-*.json
+doorbell-*.json
+errors.json
+session-logs/
+*.log

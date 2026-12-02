@@ -1,0 +1,11 @@
+#kb-stage{position:fixed;inset:0;z-index:9990;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;opacity:1;transition:opacity .65s ease}
+#kb-stage.kb-out{opacity:0}
+#kb-stage .kb-portrait{width:190px;height:190px;object-fit:cover;border-radius:50%;border:4px solid #d4a24a;box-shadow:0 0 60px rgba(212,162,74,.55)}
+#kb-stage.kb-fumble{background:rgba(20,20,24,.45)}
+#kb-stage.kb-fumble .kb-portrait{border-color:#8a8a92;filter:grayscale(.9);box-shadow:0 0 40px rgba(0,0,0,.6)}
+#kb-stage.kb-crit{background:radial-gradient(ellipse at center,rgba(176,58,46,.28),rgba(0,0,0,.45) 75%)}
+#kb-stage.kb-kill{background:rgba(5,4,8,.72)}
+#kb-stage.kb-kill .kb-portrait{border-color:#5a4a6a;filter:grayscale(1) brightness(.75)}
+#kb-stage .kb-line{font-family:serif;font-size:2.6rem;letter-spacing:.14em;color:#f0e8dc;text-shadow:0 2px 14px #000}
+#kb-stage.kb-crit .kb-line{color:#ffd98a}
+#kb-stage .kb-sub{font-size:1.15rem;color:#c9bba8;text-shadow:0 1px 8px #000}

@@ -1,0 +1,4 @@
+#ca-banner{position:fixed;bottom:14%;left:50%;transform:translateX(-50%);z-index:10000;background:rgba(16,4,6,.93);border-top:2px solid #c9a227;border-bottom:2px solid #c9a227;color:#e8dcc0;padding:20px 40px;max-width:680px;width:86%;text-align:center;box-shadow:0 14px 50px rgba(0,0,0,.8);cursor:pointer;animation:ca-in .8s ease-out}
+#ca-banner p{margin:0;font-size:23px;font-style:italic;line-height:1.45;letter-spacing:.5px}
+#ca-banner.ca-out{opacity:0;transition:opacity .9s}
+@keyframes ca-in{from{opacity:0;transform:translateX(-50%) translateY(12px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}

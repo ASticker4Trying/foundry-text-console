@@ -1,0 +1,7 @@
+#cc-overlay{position:fixed;inset:0;background:rgba(8,5,12,.84);z-index:10000;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cc-bat{position:absolute;top:-48px;color:#0d0a10;text-shadow:0 0 6px rgba(0,0,0,.9);animation-name:cc-fall;animation-timing-function:linear;animation-fill-mode:forwards;pointer-events:none}
+@keyframes cc-fall{0%{transform:translateY(0) translateX(0) rotate(-8deg)}25%{transform:translateY(28vh) translateX(18px) rotate(7deg)}50%{transform:translateY(56vh) translateX(-14px) rotate(-6deg)}75%{transform:translateY(84vh) translateX(16px) rotate(6deg)}100%{transform:translateY(112vh) translateX(0) rotate(0deg)}}
+.cc-card{position:relative;background:#1a1210;border:2px solid #c9a227;border-radius:10px;color:#e8dcc0;max-width:520px;width:90%;padding:22px 26px;text-align:center;box-shadow:0 12px 44px rgba(0,0,0,.75)}
+.cc-card h2{margin:0 0 10px;font-size:26px;color:#c9a227;letter-spacing:2px}
+.cc-card p{margin:6px 0;font-size:15px;line-height:1.45}
+.cc-card button{margin-top:14px;background:#c9a227;color:#1a1210;border:none;border-radius:6px;padding:8px 22px;font-size:15px;cursor:pointer}

@@ -1,0 +1,1 @@
+{"author":"DMKita","compatibility":{"minimum":"14","verified":"14"},"description":"A welcome panel in Foundry mirroring the console's public table state: next session, the recap, and the party's health in words.","esmodules":["party-banner.js"],"id":"party-banner","styles":["party-banner.css"],"title":"The Party Banner","version":"1.0.0"}

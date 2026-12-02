@@ -1,0 +1,7 @@
+#lr-stage{position:fixed;inset:0;z-index:9991;display:flex;align-items:center;justify-content:center;background:rgba(5,4,8,.5)}
+#lr-stage .lr-card{background:#1f1a20;color:#f0e8dc;border:1px solid #3d3340;border-top:4px solid #d4a24a;border-radius:.5rem;box-shadow:0 18px 60px rgba(0,0,0,.65);padding:1.6rem 2rem;max-width:32rem;text-align:center}
+#lr-stage .lr-art{width:170px;height:170px;object-fit:cover;border-radius:.4rem;border:2px solid #d4a24a;margin-bottom:.7rem}
+#lr-stage .lr-kind{letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;color:#c9bba8}
+#lr-stage .lr-name{font-family:serif;font-size:2rem;color:#ffd98a;margin:.35rem 0 .5rem}
+#lr-stage .lr-facts{color:#e6dbc8;line-height:1.5}
+#lr-stage .lr-dismiss{background:#2a2129;color:#f0e8dc;border:1px solid #d4a24a;border-radius:.4rem;padding:.42rem .95rem;cursor:pointer;margin-top:.6rem}

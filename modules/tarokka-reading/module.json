@@ -1,0 +1,1 @@
+{"authors":[{"name":"DMKita"}],"compatibility":{"minimum":"13","verified":"14"},"description":"When the DM performs the Tarokka reading in the text console, the cards appear on every Foundry screen and turn as they are turned.","esmodules":["tarokka-reading.js"],"id":"tarokka-reading","styles":["tarokka-reading.css"],"title":"The Tarokka Reading","version":"1.0.0"}

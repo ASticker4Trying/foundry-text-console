@@ -1,0 +1,1 @@
+{"author":"DMKita","compatibility":{"minimum":"14","verified":"14"},"description":"A sealed-parchment reveal in Foundry when the text console delivers a letter or handout — shown only on the recipient's own screen.","esmodules":["sealed-letter.js"],"id":"sealed-letter","styles":["sealed-letter.css"],"title":"The Sealed Letter","version":"1.0.0"}

@@ -1,0 +1,1 @@
+{"author":"DMKita","compatibility":{"minimum":"14","verified":"14"},"description":"Tokens leave a fading trail of mist as they move across the map. Purely local rendering; driven by token movement, with a client setting to turn it off.","esmodules":["mist-trails.js"],"id":"mist-trails","title":"Mist Trails","version":"1.0.0"}

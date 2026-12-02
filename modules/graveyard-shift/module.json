@@ -1,0 +1,1 @@
+{"author":"DMKita","compatibility":{"minimum":"14","verified":"14"},"description":"When a character falls to 0 hit points, their Foundry token turns grey — death you can see. Client-side only; lifts the moment they are back up.","esmodules":["graveyard-shift.js"],"id":"graveyard-shift","styles":[],"title":"Graveyard Shift","version":"1.0.0"}

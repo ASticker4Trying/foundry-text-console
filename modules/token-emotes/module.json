@@ -1,0 +1,1 @@
+{"author":"DMKita","compatibility":{"minimum":"14","verified":"14"},"description":"When the text console applauds a player, their Foundry token celebrates: a gold chip names them and the token hops. Driven by the console's shared table state.","esmodules":["token-emotes.js"],"id":"token-emotes","styles":["token-emotes.css"],"title":"Token Emotes","version":"1.0.0"}

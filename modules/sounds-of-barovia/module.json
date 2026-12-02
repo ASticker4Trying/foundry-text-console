@@ -1,0 +1,1 @@
+{"author":"DMKita","compatibility":{"minimum":"14","verified":"14"},"description":"Procedural WebAudio ambience (rain, storm, wind, tavern, night) driven by the text console's weather, clock, dread and presets. No audio files.","esmodules":["sounds-of-barovia.js"],"id":"sounds-of-barovia","title":"Sounds of Barovia","version":"1.0.0"}

@@ -1,0 +1,2 @@
+#te-chip{position:fixed;top:12%;left:50%;transform:translate(-50%,-8px);z-index:130;background:rgba(24,16,8,.92);color:#f3d27a;border:2px solid #d4a24a;border-radius:999px;padding:.55rem 1.3rem;font-size:1.25rem;font-weight:700;letter-spacing:.02em;opacity:0;transition:opacity .35s ease,transform .35s ease;pointer-events:none;box-shadow:0 6px 30px rgba(0,0,0,.55)}
+#te-chip.te-show{opacity:1;transform:translate(-50%,0)}

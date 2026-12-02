@@ -1,0 +1,1 @@
+{"author":"DMKita","compatibility":{"minimum":"14","verified":"14"},"description":"Bestiary reveal cards in Foundry: when the console bestiary grows or the DM reveals a creature, its art and the earned facts appear for the table.","esmodules":["lore-reveal.js"],"id":"lore-reveal","styles":["lore-reveal.css"],"title":"What the Lore Revealed","version":"1.0.0"}

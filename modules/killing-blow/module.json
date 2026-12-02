@@ -1,0 +1,1 @@
+{"author":"DMKita","compatibility":{"minimum":"14","verified":"14"},"description":"Crit, fumble and kill cinematics: portrait flashes and a bell over the fallen, driven by the text console's cinematic events.","esmodules":["killing-blow.js"],"id":"killing-blow","styles":["killing-blow.css"],"title":"The Killing Blow","version":"1.0.0"}
